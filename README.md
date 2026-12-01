@@ -207,3 +207,4 @@ Educational analytics tool. **Not investment advice.** Past performance does not
 | 2026-11-27 | `61f012f4` | 4/4 frozen | [drift](2026-11-27_drift_report.json) | [state](2026-11-27_portfolio_state.json) |
 | 2026-11-29 | `56cacd17` | 4/4 frozen | [drift](2026-11-29_drift_report.json) | [state](2026-11-29_portfolio_state.json) |
 | 2026-11-30 | `545773bf` | 4/4 frozen | [drift](2026-11-30_drift_report.json) | [state](2026-11-30_portfolio_state.json) |
+| 2026-12-01 | `ce911cd2` | 4/4 frozen | [drift](2026-12-01_drift_report.json) | [state](2026-12-01_portfolio_state.json) |
