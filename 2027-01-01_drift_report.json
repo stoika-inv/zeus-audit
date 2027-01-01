@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T05:27:59",
+  "generated_at": "2027-01-01T21:11:37",
   "inception_date": "2026-04-16",
   "days_live": 260,
   "years_live": 0.712,
@@ -15,7 +15,7 @@
   },
   "alpha": {
     "total_pp": -17.66,
-    "annualized_pp": -24.21
+    "annualized_pp": -24.22
   },
   "backtest_expected": {
     "zeus_cagr_pct": 26.84,
@@ -25,7 +25,7 @@
     "expected_alpha_total_for_period_pct": 11.05
   },
   "drift": {
-    "annualized_alpha_vs_expected_pp": -40.51,
+    "annualized_alpha_vs_expected_pp": -40.52,
     "status": "RED",
     "thresholds": {
       "yellow_pp": -5.0,
